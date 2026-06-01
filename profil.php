@@ -1,13 +1,5 @@
 
 <?php
-// profil kısmı fotoğraf ayarlanmasında zorlanmamdan dolayı
-//  çoğunluğu yapay zeka yardımı ile yapıldı.
-// profil kısmı fotoğraf ayarlanmasında zorlanmamdan dolayı
-//  çoğunluğu yapay zeka yardımı ile yapıldı.
-// profil kısmı fotoğraf ayarlanmasında zorlanmamdan dolayı
-//  çoğunluğu yapay zeka yardımı ile yapıldı.
-// profil kısmı fotoğraf ayarlanmasında zorlanmamdan dolayı
-//  çoğunluğu yapay zeka yardımı ile yapıldı.
 if (session_status() == PHP_SESSION_NONE) {
     session_start();
 }
